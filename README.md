@@ -1,23 +1,28 @@
-# Hi, I'm Vaishnavi
+# Vaishnavi Gade | AI/ML Engineer
 
-I just finished my Master's in Data Science at UAB and I'm looking for Data Analyst, AI/ML Engineer, or Gen AI Engineer roles. I like turning messy data into something people can actually use, whether that's a dashboard or a pipeline that catches bad data before it causes problems.
+I build predictive models and machine learning workflows for healthcare risk, financial fraud detection, and retail demand forecasting. I use Python and SQL for data preparation and feature engineering, and focus on evaluation, explainability, and reproducible experiments.
+
+## Experience
+
+- **Molina Healthcare · AI/ML Engineer · Sep 2025–Present** — Built patient risk models using claims and encounter data, evaluated them on imbalanced outcomes, and used SHAP and MLflow to support model interpretation and reproducibility.
+- **Truist Financial · Machine Learning Engineer · May 2022–Jul 2024** — Used PySpark and XGBoost for transaction fraud detection, evaluated false-alert trade-offs, and integrated model inference with FastAPI and Docker.
+- **Costco · Junior Machine Learning Engineer · Sep 2020–Apr 2022** — Built retail demand forecasts using lag, seasonality, and promotion features, then evaluated them with time-based validation.
+
+## Technical skills
+
+- **Data and modeling:** Python, SQL, pandas, NumPy, PySpark, scikit-learn, XGBoost
+- **Evaluation and explainability:** Cross-validation, precision and recall, ROC-AUC, forecasting error metrics, SHAP
+- **Cloud and model workflows:** AWS SageMaker, Amazon S3, Azure Machine Learning, MLflow, Docker, FastAPI
+
+## Selected projects
+
+- [Financial Transaction Data Quality Pipeline](https://github.com/vaishnavigade123/txn-data-quality-pipeline) — Validates simulated transaction batches, scores data quality, and quarantines invalid rows. Built with Python, Docker, and GitHub Actions.
+- [Retail Sales Dashboard](https://github.com/vaishnavigade123/retail-sales-dashboard-powerbi) — Interactive Power BI dashboard covering sales trends and performance by region, category, and channel.
 
 ## Education
-**Master's in Data Science**, University of Alabama at Birmingham (CGPA 3.6)
 
-## Skills
-**Languages:** Python, R, SQL
-**Visualization:** Power BI, Tableau, Excel
-**AI / ML:** LLMs, Generative AI tools
-**Libraries:** Pandas, NumPy, Matplotlib
-**Databases:** MySQL, NoSQL
+**Master of Science in Data Science**, University of Alabama at Birmingham
 
-## Certifications
-- Google Data Analytics Certificate
-- AWS Academy Data Analytics
+**Certifications:** Google Data Analytics Certificate · AWS Academy Data Analytics
 
-## Projects
-
-- **[Retail Sales Dashboard (Power BI)](https://github.com/vaishnavigade123/retail-sales-dashboard-powerbi)**: A dashboard that shows how a retail business is performing, with sales by region, category, and channel, plus a monthly trend. KPI cards give the key totals, and filters let you drill down, with every chart updating together. Built with Power BI and DAX.
-
-- **[Financial Transaction Data Quality Pipeline (Python)](https://github.com/vaishnavigade123/txn-data-quality-pipeline)**: Checks incoming transaction data for problems like duplicate transactions, invalid currency codes, and missing values before they reach reports. Each batch gets a quality score out of 100, and only the bad rows are set aside for review. Uses simulated data, with Docker and GitHub Actions.
+[Portfolio](https://vaishnavigade123.github.io/Vaishnavi-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/vaishnavi-gade-902a4b22a)
